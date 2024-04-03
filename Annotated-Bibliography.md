@@ -15,3 +15,5 @@ of Novel Defense Systems](https://pubmed-ncbi-nlm-nih-gov.offcampus.lib.washingt
 * PubMed
 * An overview and exploration about the procedure to find and analyze  genomic islands.  
 
+# CyCOGs
+- https://www.nature.com/articles/sdata2018154
