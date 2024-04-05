@@ -8,7 +8,7 @@
 * Proceedings of the Nation Academy of Sciences (PNAS)
 * An investigation of the resistance in marine cyanobacteria from genera Synechococcus and Prochlorococcus. 
 
-#[Defense Islands in Bacterial and Archaeal Genomes and Prediction
+# [Defense Islands in Bacterial and Archaeal Genomes and Prediction
 of Novel Defense Systems](https://pubmed-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/21908672/)
 ##
 * Kira S Makarova, Yuri I Wolf, Sago Snir, Eugene V Koonin
