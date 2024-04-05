@@ -1,4 +1,4 @@
-#4/3 Notes 
+# 4/3 Notes 
 ##
 * get poetry environment setup this week 
 * rename directory: response 
