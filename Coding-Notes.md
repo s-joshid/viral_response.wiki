@@ -13,4 +13,8 @@ Supplemental table 2: <br>
 * pfams with defence scores of 65 or greater and defence context variability score of 0.1 or greater taken 
 * the above list is supplemented with 35 non-pfam gene families from Makarova et al. 2011 predictions, and 23 pfams form that study that did not pass the above thresholds. 
 
+Consensus
+* take s1 and s3 and deduplicate, s2 contains all from s1 anyway 
+
+
 
