@@ -16,3 +16,7 @@
 
 # CyCOGs
 - https://www.nature.com/articles/sdata2018154
+
+# [The defensome of complex bacterial communities](https://www.nature.com/articles/s41467-024-46489-0.pdf)
+* Angelina Beavogui, Auriane Lacroix, Nicolas Wiart, Julie Poulain, Tom O. Delmont, Lucas Paoli, Patrick Wincker, and Pedro H. Oliveira
+* Nature
