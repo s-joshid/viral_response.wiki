@@ -21,7 +21,6 @@
 * Angelina Beavogui, Auriane Lacroix, Nicolas Wiart, Julie Poulain, Tom O. Delmont, Lucas Paoli, Patrick Wincker, and Pedro H. Oliveira
 * Nature
 
-# [Mechanisms and clinical importance of bacteriophage
-resistance](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC8829019/pdf/fuab048.pdf)
+# [Mechanisms and clinical importance of bacteriophage resistance](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC8829019/pdf/fuab048.pdf)
 * Julia E. Egido, Ana Rita Costa, Cristian Aparicio-Maldonado, Pieter-Jan Haas, and Stan J. J. Brouns
 * Oxford 
