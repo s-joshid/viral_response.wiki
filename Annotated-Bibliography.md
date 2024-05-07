@@ -16,8 +16,7 @@
 * PubMed
 * An overview and exploration about the procedure to find and analyze  genomic islands.  
 
-# CyCOGs
-- https://www.nature.com/articles/sdata2018154
+# [CyCOGs](https://www.nature.com/articles/sdata2018154)
 
 # [The defensome of complex bacterial communities](https://www.nature.com/articles/s41467-024-46489-0.pdf)
 * Angelina Beavogui, Auriane Lacroix, Nicolas Wiart, Julie Poulain, Tom O. Delmont, Lucas Paoli, Patrick Wincker, and Pedro H. Oliveira
@@ -27,4 +26,4 @@
 * Julia E. Egido, Ana Rita Costa, Cristian Aparicio-Maldonado, Pieter-Jan Haas, and Stan J. J. Brouns
 * Oxford 
 
-#[Understanding key features of bacterial restriction-modification systems through quantitative modeling](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC5333194/#:~:text=Restriction%2Dmodification%20(R%2DM)%20systems,protects%20the%20same%20DNA%20sequences.)
+# [Understanding key features of bacterial restriction-modification systems through quantitative modeling](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC5333194/#:~:text=Restriction%2Dmodification%20(R%2DM)%20systems,protects%20the%20same%20DNA%20sequences.)
