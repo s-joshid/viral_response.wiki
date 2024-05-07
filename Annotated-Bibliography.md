@@ -10,6 +10,8 @@
 
 # [Defense Islands in Bacterial and Archaeal Genomes and Prediction of Novel Defense Systems](https://pubmed-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/21908672/)
 ##
+
+#[Understanding key features of bacterial restriction-modification systems through quantitative modeling]()
 * Kira S Makarova, Yuri I Wolf, Sago Snir, Eugene V Koonin
 * PubMed
 * An overview and exploration about the procedure to find and analyze  genomic islands.  
@@ -24,3 +26,5 @@
 # [Mechanisms and clinical importance of bacteriophage resistance](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC8829019/pdf/fuab048.pdf)
 * Julia E. Egido, Ana Rita Costa, Cristian Aparicio-Maldonado, Pieter-Jan Haas, and Stan J. J. Brouns
 * Oxford 
+
+#[Understanding key features of bacterial restriction-modification systems through quantitative modeling](https://www-ncbi-nlm-nih-gov.offcampus.lib.washington.edu/pmc/articles/PMC5333194/#:~:text=Restriction%2Dmodification%20(R%2DM)%20systems,protects%20the%20same%20DNA%20sequences.)
