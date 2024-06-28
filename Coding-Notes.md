@@ -20,8 +20,6 @@ Consensus
 for directory in */; do find ${directory} -not -name "*.genes.fna" -not -name "*.intergenic.fna" -name "*.fna" >> paths_to_fna_files.txt ; done 
 then did 
 while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_fna_files.fna; done < paths_to_fna_files.txt
-
-while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_fna_files.fna; done < paths_to_fna_files.txt
-
+This got it into a clean format
 
 
