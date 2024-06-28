@@ -21,5 +21,7 @@ for directory in */; do find ${directory} -not -name "*.genes.fna" -not -name "*
 then did 
 while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_fna_files.fna; done < paths_to_fna_files.txt
 
+while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_fna_files.fna; done < paths_to_fna_files.txt
+
 
 
