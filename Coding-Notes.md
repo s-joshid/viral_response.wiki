@@ -103,10 +103,10 @@ Syncc8109_0010  2563723286      3.43e-172       477     99.590  99      33
 To create the table I used paul's command
 ```
 cat ./data/WH8109_blastx_cycog6_tophit.out |
- awk 'BEGIN {FS="\t"} ; {OFS="\t"} ; {print $1,$2}' > ./data/WH8109_cycog6_table.tsv
+ awk 'BEGIN {FS="\t"} ; {OFS="\t"} ; {print $1,$2}' > ./data/WH8109_cycog6_table.tsv sed -i -r 's/\|/\t/' ./data/WH8109_cycog6_table.tsv
 ```
 
-Output:
+Output
 Syncc8109_0001  2563723277
 Syncc8109_0002  2563723278
 Syncc8109_0003  2563723279
@@ -117,11 +117,5 @@ Syncc8109_0007  2563723283
 Syncc8109_0008  2563723284
 Syncc8109_0009  2563723285
 Syncc8109_0010  2563723286
-
-Then re-formatted as paul did with 
-```
-sed -i -r 's/\|/\t/' ./data/WH8109_cycog6_table.tsv
-```
-
 
 
