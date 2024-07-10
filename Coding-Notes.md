@@ -122,4 +122,17 @@ Last step to match up genes to cycog with ortholog metadat csv
 
 then spend next couple days getting preliminary results
 
+Notes for script: 
+have echo statements to state at what point the script currently is performing
+comments denoting which steps take longer--> also include this in the documentation 
+make number of threads as a variable in your script as ppl will change this according to their needs 
+
+Goal: 
+script ready by next week for review and then will debug 
+
+next steps:
+get the rest of the genomes up 
+spend some time creating a plan of how to summarize infection related data
+
+
 
