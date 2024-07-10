@@ -25,16 +25,16 @@ This got it into a clean format
 
 # steps to create Protein DB 
 
-'''for directory in */; do find ${directory}  -name "*.faa" >> paths_to_fna_files.txt ; done'''
+```for directory in */; do find ${directory}  -name "*.faa" >> paths_to_fna_files.txt ; done```
 and then did  
-'''while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_faa_files.faa; done < paths_to_faa_files.txt'''
+```while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_faa_files.faa; done < paths_to_faa_files.txt```
 To make this into a db 
-'''singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif makeblastdb -in ./data/img_data_cycog6/cleaned_faa_files.
-faa -dbtype prot -parse_seqids -out ./data/cycog_db -title "cycog db"'''
+```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif makeblastdb -in ./data/img_data_cycog6/cleaned_faa_files.
+faa -dbtype prot -parse_seqids -out ./data/cycog_db -title "cycog db"```
 Check by 
-'''singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info'''
+```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info```
 Then ran 
-'''singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info'''
+```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info```
 
 
 
