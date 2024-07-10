@@ -29,12 +29,44 @@ This got it into a clean format
 and then did  
 ```while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_faa_files.faa; done < paths_to_faa_files.txt```
 To make this into a db 
-```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif makeblastdb -in ./data/img_data_cycog6/cleaned_faa_files.
-faa -dbtype prot -parse_seqids -out ./data/cycog_db -title "cycog db"```
+```
+singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif makeblastdb -in ./data/img_data_cycog6/cleaned_faa_files.
+faa -dbtype prot -parse_seqids -out ./data/cycog_db -title "cycog db"
+```
 Check by 
-```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info```
+```
+singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info
+```
 Then ran 
-```singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info```
+```
+singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info
+```
+
+Checks performed:
+```
+grep ">" ./img_data_cycog6/cleaned_faa_files.faa| wc --l
+```
+output: 964870
+```
+wc -l ortholog-metadata.csv
+```
+output: 964923 ortholog-metadata.csv
+
+To see if db was properly created:
+```
+singularity exec --no-home --bind ${TO_MOUNT}:${TO_MOUNT} ./containers/blastx.sif blastdbcmd -db './data/cycog_db' -info
+```
+
+Output: 
+Database: cycog db
+        964,870 sequences; 249,643,625 total residues
+
+Date: Jul 9, 2024  11:39 PM     Longest sequence: 28,178 residues
+
+BLASTDB Version: 5
+
+Volumes:
+        /home/djoshi89/viral_repsosne/data/cycog_db
 
 
 
