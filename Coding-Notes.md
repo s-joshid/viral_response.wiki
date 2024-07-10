@@ -118,4 +118,8 @@ Syncc8109_0008  2563723284
 Syncc8109_0009  2563723285
 Syncc8109_0010  2563723286
 
+Last step to match up genes to cycog with ortholog metadat csv 
+
+then spend next couple days getting preliminary results
+
 
