@@ -25,7 +25,7 @@ This got it into a clean format
 
 # steps to create Protein DB 
 
-```for directory in */; do find ${directory}  -name "*.faa" >> paths_to_fna_files.txt ; done```
+```for directory in */; do find ${directory}  -name "*.faa" >> paths_to_faa_files.txt ; done```
 and then did  
 ```while read -r path; do sed 's/\(>[^ ]*\).*/\1/' ./${path} >> cleaned_faa_files.faa; done < paths_to_faa_files.txt```
 To make this into a db 
